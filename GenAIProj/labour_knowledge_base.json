@@ -1,0 +1,91 @@
+[
+  {
+    "id": "CW_WAGE_DEF_001",
+    "law": "Code on Wages, 2019",
+    "section": "Section 2(y)",
+    "title": "Definition of Wages - 50% Rule",
+    "category": "Wage Structure",
+    "risk_level": "High",
+    "transitional": false,
+    "applicability": "All establishments",
+    "rule_type": "Structural",
+    "rule_text": "Allowances cannot exceed 50% of total remuneration. If excluded components exceed 50%, excess amount must be added back to wages.",
+    "formula_machine": "wages = max(basic + da + retaining_allowance, 0.5 * gross_salary)",
+    "formula_display": "Wages = MAX(Basic + DA + Retaining Allowance, 50% of Gross Salary)",
+    "conditions": "Applies for PF, Gratuity, Bonus, ESI and Leave Encashment calculations.",
+    "effective_year": 2019,
+    "keywords": ["50 percent rule", "allowance cap", "wage definition", "50% cap"]
+  },
+
+  {
+    "id": "CW_MIN_WAGE_002",
+    "law": "Code on Wages, 2019",
+    "section": "Minimum Wage Provision",
+    "title": "National Floor Wage",
+    "category": "Minimum Wage",
+    "risk_level": "High",
+    "transitional": false,
+    "applicability": "All employees",
+    "rule_type": "Threshold",
+    "rule_text": "Minimum wage must not be lower than the National Floor Wage notified by the Central Government.",
+    "formula_machine": "gross_salary >= notified_floor_wage",
+    "formula_display": "Gross Salary ≥ National Floor Wage",
+    "conditions": "Applies to all scheduled employments.",
+    "effective_year": 2019,
+    "keywords": ["minimum wage", "floor wage", "national floor wage"]
+  },
+
+  {
+    "id": "CW_OT_003",
+    "law": "Code on Wages, 2019",
+    "section": "Overtime Provision",
+    "title": "Overtime Wages",
+    "category": "Working Hours",
+    "risk_level": "Medium",
+    "transitional": false,
+    "applicability": "Employees working beyond prescribed hours",
+    "rule_type": "Calculation",
+    "rule_text": "Overtime wages must be paid at twice the normal rate of wages.",
+    "formula_machine": "ot_pay = (wages / (working_days * working_hours)) * 2 * ot_hours",
+    "formula_display": "OT Pay = (Wages / (Days × Hours)) × 2 × OT Hours",
+    "conditions": "Applicable when employee works beyond daily/weekly limit.",
+    "effective_year": 2019,
+    "keywords": ["overtime", "double wages", "2x pay"]
+  },
+
+  {
+    "id": "SS_PF_004",
+    "law": "Code on Social Security, 2020",
+    "section": "Chapter III",
+    "title": "Provident Fund Contribution",
+    "category": "PF",
+    "risk_level": "High",
+    "transitional": true,
+    "applicability": "Establishments with 20 or more employees",
+    "rule_type": "Calculation",
+    "rule_text": "Employee and employer must contribute 12% of wages towards Provident Fund, subject to wage ceiling.",
+    "formula_machine": "employee_pf = wages * 0.12; employer_pf = wages * 0.12",
+    "formula_display": "Employee 12% + Employer 12% of Wages",
+    "conditions": "Subject to wage ceiling as notified.",
+    "effective_year": 2020,
+    "keywords": ["pf", "12 percent", "provident fund"]
+  },
+
+  {
+    "id": "SS_GRAT_005",
+    "law": "Code on Social Security, 2020",
+    "section": "Gratuity Provision",
+    "title": "Gratuity Calculation",
+    "category": "Gratuity",
+    "risk_level": "High",
+    "transitional": false,
+    "applicability": "After 5 years of service (1 year for fixed term)",
+    "rule_type": "Calculation",
+    "rule_text": "Gratuity is payable at the rate of 15 days wages for every completed year of service.",
+    "formula_machine": "gratuity = (wages / 26) * 15 * years_of_service",
+    "formula_display": "Gratuity = (Wages / 26) × 15 × Years of Service",
+    "conditions": "Payable upon resignation, retirement or termination.",
+    "effective_year": 2020,
+    "keywords": ["gratuity", "15 days wages"]
+  }
+]

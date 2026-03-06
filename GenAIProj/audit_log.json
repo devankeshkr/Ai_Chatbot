@@ -1,0 +1,128 @@
+[
+  {
+    "timestamp": "2026-02-18T21:59:19.351348",
+    "query": "What is PF formula?",
+    "answer": "None",
+    "confidence": "High"
+  },
+  {
+    "timestamp": "2026-02-18T22:03:37.898547",
+    "query": "how calculate pf in new wage code?",
+    "answer": "No information available in the provided context.",
+    "confidence": "High"
+  },
+  {
+    "timestamp": "2026-02-18T22:05:02.323603",
+    "query": "What is 50 percent rule in new wage code",
+    "answer": "No information found in the provided context.",
+    "confidence": "High"
+  },
+  {
+    "timestamp": "2026-02-18T22:08:06.729446",
+    "query": "What is 50 percent rule in new wage code?",
+    "answer": "No information available in the provided context.",
+    "confidence": "High"
+  },
+  {
+    "timestamp": "2026-02-18T22:10:23.101242",
+    "query": "What is gratuity provision?",
+    "answer": "If Allowances > 50% of Total CTC, excess amount added to Basic Wages.",
+    "confidence": "High"
+  },
+  {
+    "timestamp": "2026-02-18T22:24:20.638668",
+    "query": "What is gratuity provision?",
+    "answer": "None",
+    "confidence": "High"
+  },
+  {
+    "timestamp": "2026-02-18T22:27:36.717537",
+    "query": "What is gratuity provision?",
+    "answer": "**Law:** Code on Social Security, 2020\n**Section:** Gratuity Provision\n**Title:** Gratuity Calculation\n**Category:** Gratuity\n**Rule:** Gratuity is payable at the rate of 15 days wages for every completed year of service.\n**Formula:** Gratuity = (Wages / 26) \u00d7 15 \u00d7 Years of Service\n**Conditions:** Payable upon resignation, retirement or termination.\n**Effective Year:** 2020",
+    "confidence": "High"
+  },
+  {
+    "timestamp": "2026-02-18T22:29:13.205089",
+    "query": "if i work in a organization 5 year with 20000 basic pay what is my graduty payment?",
+    "answer": "**Gratuity Calculation:**\n*   **Formula:** Gratuity = (Wages / 26) \u00d7 15 \u00d7 Years of Service\n*   **Years of Service:** 5 years\n\n**Wages Definition Conflict:**\n*   As per the Code on Wages, 2019, Section 2(y), \"Wages\" for Gratuity calculation are defined as `MAX(Basic + DA + Retaining Allowance, 50% of Gross Salary)`.\n*   The provided information only includes \"basic pay\" (20000) and lacks details on Dearness Allowance (DA), Retaining Allowance, and Gross Salary.\n*   Therefore, the complete \"Wages\" as legally defined for Gratuity cannot be determined with the provided information.\n\n**Conclusion:** A precise gratuity payment cannot be calculated without the full components required to determine \"Wages\" as per the Code on Wages, 2019.",
+    "confidence": "High"
+  },
+  {
+    "timestamp": "2026-02-18T22:30:14.369443",
+    "query": "if i work in a organization 5 year with 20000 basic pay what is my graduty payment amount?",
+    "answer": "Based on the provided context:\n\n*   **Law:** Code on Social Security, 2020\n*   **Section:** Gratuity Provision\n*   **Rule:** Gratuity is payable at the rate of 15 days wages for every completed year of service.\n*   **Formula:** Gratuity = (Wages / 26) \u00d7 15 \u00d7 Years of Service\n\n**Calculation:**\n1.  **Wages:** The question provides \"20000 basic pay\". As per the Code on Wages, 2019, Section 2(y), \"Wages\" for gratuity calculation should be determined by `MAX(Basic + DA + Retaining Allowance, 50% of Gross Salary)`. However, since only \"basic pay\" is provided and other components (DA, Retaining Allowance, Gross Salary) are missing, the full definition of \"Wages\" as per the 50% rule cannot be applied. Therefore, for this calculation, \"Wages\" is assumed to be the provided basic pay of 20000.\n2.  **Years of Service:** 5 years\n\nGratuity = (20000 / 26) \u00d7 15 \u00d7 5\nGratuity = 769.23 \u00d7 15 \u00d7 5\nGratuity = 11538.45 \u00d7 5\nGratuity = 57692.25\n\n**Gratuity Payment Amount:** \u20b957,692.25\n\n**Note:** The precise \"Wages\" as defined by the Code on Wages, 2019, Section 2(y) could not be fully determined due to the absence of information regarding Dearness Allowance (DA), Retaining Allowance, and Gross Salary. The calculation uses the provided basic pay as the \"Wages\" component.",
+    "confidence": "High"
+  },
+  {
+    "timestamp": "2026-02-18T22:33:16.093639",
+    "query": "if i work in a organization 5 year with 20000 basic pay what is my graduty payment amount?",
+    "answer": "*   **Law Applied:** Code on Social Security, 2020 - Gratuity Provision; Code on Wages, 2019 - Definition of Wages - 50% Rule.\n*   **Gratuity Formula:** Gratuity = (Wages / 26) \u00d7 15 \u00d7 Years of Service\n*   **Given Information:**\n    *   Years of Service: 5 years\n    *   Basic Pay: 20000\n*   **Missing Information for 'Wages' Calculation:**\n    *   The Code on Wages, 2019, Section 2(y) defines 'Wages' for Gratuity calculation as `MAX(Basic + DA + Retaining Allowance, 50% of Gross Salary)`.\n    *   To accurately determine 'Wages' as per this definition, information regarding Dearness Allowance (DA), Retaining Allowance, and Gross Salary is required. Only Basic Pay is provided.\n*   **Conclusion:** Due to the absence of complete wage components (DA, Retaining Allowance, Gross Salary) needed to apply the 'Definition of Wages - 50% Rule', the precise gratuity payment amount cannot be calculated with the information provided.",
+    "confidence": "High"
+  },
+  {
+    "timestamp": "2026-02-18T22:43:29.506667",
+    "query": "if i work in a organization 5 year with 20000 basic pay what is my graduty payment amount?",
+    "answer": "Law Applied: Code on Social Security, 2020 - Gratuity Provision\nFormula Used: Gratuity = (Wages / 26) \u00d7 15 \u00d7 Years of Service\nAssumptions: Basic Pay is treated as Wages as per Rule 4, since no other wage breakup or Gross Salary is provided.\nCalculation:\nWages = 20000\nYears of Service = 5\nGratuity = (20000 / 26) \u00d7 15 \u00d7 5\nGratuity = 769.230769... \u00d7 15 \u00d7 5\nGratuity = 11538.461535... \u00d7 5\nGratuity = 57692.307675...\n\nFinal Answer: 57692.31\n\nConflict Detected: True",
+    "confidence": "High"
+  },
+  {
+    "timestamp": "2026-02-18T22:47:33.906018",
+    "query": "Is the following salary structure compliant under the Code on Wages, 2019 and Code on Social Security, 2020? Check 50% wage rule, PF, ESI, and gratuity applicability.\n\nBasic: 8500\nDA: 2200\nHRA: 3100\nGross: 17000\nPF: 1380\nESI: 127\nGratuity: 0\nBilling Rate: 21000",
+    "answer": "Law Applied:\n*   Code on Wages, 2019 - Section 2(y) (Definition of Wages - 50% Rule)\n*   Code on Social Security, 2020 - Chapter III (Provident Fund Contribution)\n*   Code on Social Security, 2020 - Gratuity Provision (Gratuity Calculation)\n\nFormula Used:\n*   Wages = MAX(Basic + DA + Retaining Allowance, 50% of Gross Salary)\n*   Employee PF Contribution = 12% of Wages\n*   Gratuity = (Wages / 26) \u00d7 15 \u00d7 Years of Service\n\nAssumptions:\n*   Retaining Allowance is 0 as not provided.\n*   The provided PF amount (1380) represents the employee's contribution.\n*   No wage ceiling is applied for PF calculation as none is provided.\n\nCalculation:\n\n**1. Wages as per 50% Rule (Code on Wages, 2019, Section 2(y)):**\n    *   Basic + DA = 8500 + 2200 = 10700\n    *   50% of Gross Salary = 0.50 * 17000 = 8500\n    *   Wages for statutory purposes = MAX(10700, 8500) = 10700\n    *   Excluded components (Allowances) = Gross Salary - (Basic + DA) = 17000 - 10700 = 6300\n    *   50% of Total Remuneration = 8500\n    *   Since 6300 (excluded components) is not greater than 8500 (50% of Gross), no excess amount is added back to wages.\n    *   **Compliance:** Compliant. The wage base for statutory calculations is 10700.\n\n**2. Provident Fund Contribution (Code on Social Security, 2020, Chapter III):**\n    *   Calculated Wages for PF = 10700\n    *   Expected Employee PF Contribution = 12% of 10700 = 1284\n    *   Provided PF Contribution = 1380\n    *   **Compliance:** Non-compliant. The provided PF contribution (1380) does not match 12% of the calculated wages (10700), which should be 1284.\n\n**3. ESI Applicability:**\n    *   **Compliance:** Cannot assess. No law or rule for ESI is provided in the context.\n\n**4. Gratuity Applicability (Code on Social Security, 2020, Gratuity Provision):**\n    *   Calculated Wages for Gratuity = 10700\n    *   The law defines the formula for gratuity calculation upon specific events (resignation, retirement, termination).\n    *   To assess the \"Gratuity: 0\" provided, \"Years of Service\" and a \"triggering event\" are required. These are missing.\n    *   **Compliance:** Cannot assess the compliance of \"Gratuity: 0\" without years of service and event details. The law for gratuity calculation is applicable.\n\nFinal Answer:\n**Compliance Status:**\n*   **50% Wage Rule:** Compliant.\n*   **Provident Fund:** Non-compliant.\n*   **ESI:** Cannot assess (missing law/rule).\n*   **Gratuity:** Cannot assess (missing years of service/event details).\n\nConflict Detected: True",
+    "confidence": "High"
+  },
+  {
+    "timestamp": "2026-02-19T05:53:03.359166",
+    "query": " Code on Wages 2019,",
+    "answer": "Law Applied: Code on Wages, 2019\nFormula Used:\n*   For Wage Definition (50% Rule): Wages = MAX(Basic + DA + Retaining Allowance, 50% of Gross Salary)\n*   For Minimum Wage: Gross Salary \u2265 National Floor Wage\n*   For Overtime Wages: OT Pay = (Wages / (Days \u00d7 Hours)) \u00d7 2 \u00d7 OT Hours\nAssumptions (if any): None.\nCalculation: Required inputs for calculation are completely missing.\nFinal Answer: The Code on Wages, 2019, as per the provided context, includes provisions for the definition of Wages (50% Rule), Minimum Wage (National Floor Wage), and Overtime Wages.\n\nConflict Detected: True",
+    "confidence": "High"
+  },
+  {
+    "timestamp": "2026-02-19T05:56:29.216278",
+    "query": " Code on Wages 2019,",
+    "answer": "Okay, I will provide short structured answers based on the provided context from the Code on Wages, 2019 and Code on Social Security, 2020.",
+    "confidence": "Medium"
+  },
+  {
+    "timestamp": "2026-02-19T05:56:42.808588",
+    "query": " Code on Wages 2019,",
+    "answer": "Okay, I will provide short structured answers based on the provided context from the Code on Wages, 2019 and Code on Social Security, 2020.",
+    "confidence": "Medium"
+  },
+  {
+    "timestamp": "2026-02-19T05:56:54.243605",
+    "query": " whatn is Code on Wages ",
+    "answer": "This query cannot be answered from the given context. The context describes various sections, rules, and formulas within the Code on Wages, 2019 and Code on Social Security, 2020 but does not provide a general description of what the Code on Wages is.",
+    "confidence": "High"
+  },
+  {
+    "timestamp": "2026-02-19T05:57:12.965360",
+    "query": " rules of  Code on Wages ",
+    "answer": "Law Applied: Code on Wages, 2019\n*   Section 2(y): Definition of Wages - 50% Rule: Wages = MAX(Basic + DA + Retaining Allowance, 50% of Gross Salary)\n*   Minimum Wage Provision: Gross Salary \u2265 National Floor Wage\n*   Overtime Provision: OT Pay = (Wages / (Days \u00d7 Hours)) \u00d7 2 \u00d7 OT Hours\n\nLaw Applied: Code on Social Security, 2020\n*   Chapter III: Provident Fund Contribution: Employee 12% + Employer 12% of Wages\n\nConflict Detected: False",
+    "confidence": "Medium"
+  },
+  {
+    "timestamp": "2026-02-19T06:00:57.063602",
+    "query": " What is the 50% rule under the new wage code?",
+    "answer": "Law Applied: Code on Wages, 2019\nSection: Section 2(y)\nTitle: Definition of Wages - 50% Rule\nRule: Allowances cannot exceed 50% of total remuneration. If excluded components exceed 50%, excess amount must be added back to wages.\nFormula: Wages = MAX(Basic + DA + Retaining Allowance, 50% of Gross Salary)\n\nConflict Detected: False",
+    "confidence": "Medium"
+  },
+  {
+    "timestamp": "2026-02-19T06:01:54.391005",
+    "query": " If Basic + DA is 40% of gross salary, is it compliant?",
+    "answer": "Law Applied: Code on Wages, 2019; Section 2(y)\nFormula Used: Wages = MAX(Basic + DA + Retaining Allowance, 50% of Gross Salary)\nAssumptions: Retaining Allowance is zero.\nCalculation: If Basic + DA is 40% of Gross Salary, then as per the 50% Rule, Wages = 50% of Gross Salary.\nFinal Answer: Non-compliant.\n\nConflict Detected: True",
+    "confidence": "High"
+  },
+  {
+    "timestamp": "2026-02-19T06:09:20.096255",
+    "query": "Basic \u20b98,500, DA \u20b92,200, HRA \u20b93,100, Gross \u20b917,000. Are wages compliant with 50% rule?",
+    "answer": "Law Applied: Code on Wages, 2019\nSection: Section 2(y)\nTitle: Definition of Wages - 50% Rule\nFormula Used: Wages = MAX(Basic + DA + Retaining Allowance, 50% of Gross Salary)\nAssumptions: Retaining Allowance is \u20b90.\nCalculation:\nBasic + DA = \u20b98,500 + \u20b92,200 = \u20b910,700\n50% of Gross Salary = 0.50 * \u20b917,000 = \u20b98,500\nWages = MAX(\u20b910,700, \u20b98,500) = \u20b910,700\nFinal Answer: Wages = \u20b910,700\n\nConflict Detected: True",
+    "confidence": "High"
+  },
+  {
+    "timestamp": "2026-02-19T10:25:48.858551",
+    "query": "Basic \u20b98,500, DA \u20b92,200, HRA \u20b93,100, Gross \u20b917,000. Are wages compliant with 50% rule?",
+    "answer": "Law Applied: Code on Wages, 2019\nSection: Section 2(y)\nTitle: Definition of Wages - 50% Rule\nFormula Used: Wages = MAX(Basic + DA + Retaining Allowance, 50% of Gross Salary)\nAssumptions: Retaining Allowance is \u20b90.\nCalculation:\nBasic + DA = \u20b98,500 + \u20b92,200 = \u20b910,700\n50% of Gross Salary = 0.50 * \u20b917,000 = \u20b98,500\nWages = MAX(\u20b910,700, \u20b98,500) = \u20b910,700\nFinal Answer: Wages = \u20b910,700\n\nConflict Detected: True",
+    "confidence": "High"
+  }
+]
